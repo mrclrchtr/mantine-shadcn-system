@@ -1,10 +1,10 @@
-export type { PresetDefinition, PresetName } from './types';
-export { zinc } from './zinc';
-export { stone } from './stone';
+export { stone } from "./stone";
+export type { PresetDefinition, PresetName } from "./types";
+export { zinc } from "./zinc";
 
-import type { PresetName, PresetDefinition } from './types';
-import { zinc } from './zinc';
-import { stone } from './stone';
+import { stone } from "./stone";
+import type { PresetDefinition, PresetName } from "./types";
+import { zinc } from "./zinc";
 
 export const PRESETS: Record<PresetName, PresetDefinition> = {
   zinc,

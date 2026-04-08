@@ -1,0 +1,35 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/block-github-without-gh.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/biome-check.sh",
+            "timeout": 15,
+            "statusMessage": "Biome check..."
+          },
+          {
+            "type": "command",
+            "command": "bash .claude/hooks/tsc-check.sh",
+            "timeout": 30,
+            "statusMessage": "Type checking..."
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 // Types
-export type { SemanticTokens } from './tokens/semantic-tokens';
-export { TOKEN_CSS_VAR_MAP } from './tokens/maps';
 
+export { PRESETS, stone, zinc } from "./presets";
 // Presets
-export type { PresetDefinition, PresetName } from './presets/types';
-export { zinc, stone, PRESETS } from './presets';
+export type { PresetDefinition, PresetName } from "./presets/types";
+export { TOKEN_CSS_VAR_MAP } from "./tokens/maps";
+export type { SemanticTokens } from "./tokens/semantic-tokens";
 
 // Declaration merging side-effect
-import './types/mantine.d';
+import "./types/mantine.d";
