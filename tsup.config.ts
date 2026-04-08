@@ -1,12 +1,12 @@
-import { defineConfig } from 'tsup';
+import { defineConfig } from "tsup";
 
 export default defineConfig({
-  entry: ['src/index.ts'],
-  format: ['esm', 'cjs'],
+  entry: ["src/index.ts", "src/tailwind/index.ts"],
+  format: ["esm", "cjs"],
   dts: true,
   sourcemap: true,
   clean: true,
-  external: ['react', 'react-dom', '@mantine/core', '@mantine/hooks'],
+  external: ["react", "react-dom", "@mantine/core", "@mantine/hooks"],
   treeshake: true,
   splitting: false,
 });

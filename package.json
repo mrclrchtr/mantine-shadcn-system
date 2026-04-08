@@ -17,6 +17,16 @@
         "default": "./dist/index.cjs"
       }
     },
+    "./tailwind": {
+      "import": {
+        "types": "./dist/tailwind/index.d.ts",
+        "default": "./dist/tailwind/index.js"
+      },
+      "require": {
+        "types": "./dist/tailwind/index.d.cts",
+        "default": "./dist/tailwind/index.cjs"
+      }
+    },
     "./styles.css": "./dist/styles.css"
   },
   "sideEffects": [

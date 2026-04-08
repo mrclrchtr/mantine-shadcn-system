@@ -1,0 +1,1 @@
+export { mantineShadcnPreset } from "./preset";
