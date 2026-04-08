@@ -1,13 +1,11 @@
-import type {
-  CSSVariablesResolver,
-  MantineThemeOverride,
-} from "@mantine/core";
+import type { CSSVariablesResolver, MantineThemeOverride } from "@mantine/core";
 import { createTheme } from "@mantine/core";
-
-import type { PresetName } from "../presets/types";
 import { PRESETS } from "../presets";
+import type { PresetName } from "../presets/types";
 import { generateColorTuple } from "./color-utils";
+import { getComponentOverrides } from "./component-overrides";
 import { createCssVariablesResolver } from "./css-variables-resolver";
+import { variantColorResolver } from "./variant-color-resolver";
 
 export interface GetThemeOptions {
   preset: PresetName;
@@ -56,6 +54,10 @@ export function getTheme(options: GetThemeOptions): ThemeResult {
       "app-primary": generateColorTuple(lightTokens.primary),
       "app-destructive": generateColorTuple(lightTokens.destructive),
     },
+
+    variantColorResolver,
+
+    components: getComponentOverrides(),
 
     other: {
       semanticTokens: lightTokens,
