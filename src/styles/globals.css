@@ -1,0 +1,18 @@
+/* mantine-shadcn-system — global styles */
+/* Consumers: import 'mantine-shadcn-system/styles.css' */
+
+*,
+*::before,
+*::after {
+  border-width: 0;
+  border-style: solid;
+  border-color: var(--app-border);
+}
+
+body {
+  background-color: var(--app-background);
+  color: var(--app-foreground);
+  font-feature-settings: "rlig" 1, "calt" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
